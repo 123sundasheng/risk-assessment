@@ -1,0 +1,156 @@
+{
+  "meta_info": {
+    "source": "科技成果评估规范",
+    "version": "1.0",
+    "description": "保险投保标的自动化评估指标体系"
+  },
+  "dimensions": {
+    "scientific_value": {
+      "name": "科学价值 (Scientific Value)",
+      "description": "评价科学创新度（对知识框架的拓展）和学科影响力（对学科推动程度）",
+      "weight": 0.20,
+      "sub_metrics": {
+        "innovation": {
+          "name": "科学创新度",
+          "description": "是否提出了新的理论、方法或发现",
+          "weight": 0.50
+        },
+        "academic_impact": {
+          "name": "学科影响力",
+          "description": "成果对相关学科发展的推动作用及学术认可度",
+          "weight": 0.50
+        }
+      }
+    },
+    "technical_value": {
+      "name": "技术价值 (Technical Value)",
+      "description": "评价技术创新度、成熟度（TRL）和先进度",
+      "weight": 0.20,
+      "sub_metrics": {
+        "innovation": {
+          "name": "技术创新度",
+          "description": "技术突破的程度（由微创新到颠覆性创新）",
+          "weight": 0.40
+        },
+        "maturity": {
+          "name": "技术成熟度 (TRL)",
+          "description": "基于 TRL 1-9 级标准评定技术所处的阶段",
+          "weight": 0.40,
+          "reference": "trl_definitions"
+        },
+        "advancedness": {
+          "name": "技术先进度",
+          "description": "核心技术参数与国内外同类技术的对比水平",
+          "weight": 0.20
+        }
+      }
+    },
+    "economic_value": {
+      "name": "经济价值 (Economic Value)",
+      "description": "评估已产生收益和预期收益",
+      "weight": 0.20,
+      "sub_metrics": {
+        "direct_revenue": {
+          "name": "直接经济效益",
+          "description": "已实现的销售收入、利润等财务指标",
+          "weight": 0.50
+        },
+        "potential_revenue": {
+          "name": "预期经济效益",
+          "description": "未来市场规模预测及潜在盈利能力",
+          "weight": 0.50
+        }
+      }
+    },
+    "social_cultural_value": {
+      "name": "社会文化价值 (Social & Cultural Value)",
+      "description": "对社会发展的宏观影响及衍生价值观的影响",
+      "weight": 0.20,
+      "sub_metrics": {
+        "macro_impact": {
+          "name": "社会宏观影响",
+          "description": "对公共安全、环境保护、就业及民生改善的贡献",
+          "weight": 0.50
+        },
+        "values_alignment": {
+          "name": "价值观导向",
+          "description": "是否符合社会主流价值观及伦理道德标准",
+          "weight": 0.50
+        }
+      }
+    },
+    "transformation_promotion": {
+      "name": "转化推广潜力 (Transformation & Promotion)",
+      "description": "评估持续开发能力、推广应用能力及政策支撑",
+      "weight": 0.20,
+      "sub_metrics": {
+        "sustained_dev": {
+          "name": "持续开发能力",
+          "description": "研发团队实力、资金保障及技术迭代潜力",
+          "weight": 0.20
+        },
+        "application_promotion": {
+          "name": "推广应用能力",
+          "description": "市场渠道建设、用户接受度及商业化落地能力",
+          "weight": 0.20
+        },
+        "iteration_speed": {
+          "name": "技术更迭速度",
+          "description": "产品更新换代的频率及响应市场变化的能力",
+          "weight": 0.20
+        },
+        "ip_protection": {
+          "name": "知识产权保护",
+          "description": "专利布局、技术秘密保护措施及法律风险",
+          "weight": 0.20
+        },
+        "policy_support": {
+          "name": "政策法规支撑",
+          "description": "是否符合国家产业政策导向及获得相关扶持",
+          "weight": 0.20
+        }
+      }
+    }
+  },
+  "trl_definitions": {
+    "description": "技术就绪度 (Technology Readiness Level)",
+    "levels": {
+      "1": {
+        "name": "TRL 1 - 基础研究",
+        "criteria": "基本原理被观察和报道，发现科学现象"
+      },
+      "2": {
+        "name": "TRL 2 - 技术概念形成",
+        "criteria": "形成技术概念或应用设想，明确基本原理"
+      },
+      "3": {
+        "name": "TRL 3 - 原理验证 (PoC)",
+        "criteria": "关键功能或特性的分析与实验验证（实验室环境）"
+      },
+      "4": {
+        "name": "TRL 4 - 部件/面包板验证 (实验室)",
+        "criteria": "部件或面包板在实验室环境中通过验证"
+      },
+      "5": {
+        "name": "TRL 5 - 部件/面包板验证 (相关环境)",
+        "criteria": "部件或面包板在模拟或相关环境中通过验证"
+      },
+      "6": {
+        "name": "TRL 6 - 原型演示 (相关环境)",
+        "criteria": "系统/子系统模型或原型在相关环境中完成演示"
+      },
+      "7": {
+        "name": "TRL 7 - 原型演示 (真实环境)",
+        "criteria": "系统原型在实际运行环境（或高度逼真环境）中完成演示"
+      },
+      "8": {
+        "name": "TRL 8 - 系统定型",
+        "criteria": "实际系统制作完成，并通过试验和示范验证（具备投产条件）"
+      },
+      "9": {
+        "name": "TRL 9 - 实际系统应用",
+        "criteria": "实际系统通过成功执行任务验证（成熟商业化应用）"
+      }
+    }
+  }
+}

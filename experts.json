@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "EXP_001",
+    "name": "Sarah Smith",
+    "title": "Chief Technology Officer (CTO)",
+    "domain": "Consumer Electronics",
+    "years_experience": 16,
+    "expertise_tags": [
+      "Consumer",
+      "Market Analysis"
+    ],
+    "evaluation_style": {
+      "bias": "User-centric design focus",
+      "strictness": 5,
+      "focus_dimension": "technical_value"
+    },
+    "bio": "A seasoned Chief Technology Officer (CTO) with over 30 years in Consumer Electronics. Known for pragmatic analysis."
+  },
+  {
+    "id": "EXP_002",
+    "name": "Anna Lee",
+    "title": "Senior Industry Analyst",
+    "domain": "Artificial Intelligence (LLM/CV)",
+    "years_experience": 26,
+    "expertise_tags": [
+      "Artificial",
+      "Financial Modeling"
+    ],
+    "evaluation_style": {
+      "bias": "Conservative risk appetite",
+      "strictness": 7,
+      "focus_dimension": "scientific_value"
+    },
+    "bio": "A seasoned Senior Industry Analyst with over 12 years in Artificial Intelligence (LLM/CV). Known for pragmatic analysis."
+  },
+  {
+    "id": "EXP_003",
+    "name": "Hiroshi Brown",
+    "title": "Senior Industry Analyst",
+    "domain": "Fintech & Blockchain",
+    "years_experience": 35,
+    "expertise_tags": [
+      "Fintech",
+      "Risk Assessment"
+    ],
+    "evaluation_style": {
+      "bias": "Prioritizes social impact",
+      "strictness": 5,
+      "focus_dimension": "scientific_value"
+    },
+    "bio": "A seasoned Senior Industry Analyst with over 18 years in Fintech & Blockchain. Known for pragmatic analysis."
+  },
+  {
+    "id": "EXP_004",
+    "name": "Sarah Lee",
+    "title": "Legal Counsel",
+    "domain": "Cybersecurity & Data Privacy",
+    "years_experience": 33,
+    "expertise_tags": [
+      "Cybersecurity",
+      "Risk Assessment"
+    ],
+    "evaluation_style": {
+      "bias": "Strict adherence to compliance",
+      "strictness": 10,
+      "focus_dimension": "transformation_promotion"
+    },
+    "bio": "A seasoned Legal Counsel with over 19 years in Cybersecurity & Data Privacy. Known for pragmatic analysis."
+  },
+  {
+    "id": "EXP_005",
+    "name": "Wei Wilson",
+    "title": "Product Strategy VP",
+    "domain": "Biotech & MedTech",
+    "years_experience": 32,
+    "expertise_tags": [
+      "Biotech",
+      "Financial Modeling"
+    ],
+    "evaluation_style": {
+      "bias": "Skeptical of unproven tech",
+      "strictness": 9,
+      "focus_dimension": "scientific_value"
+    },
+    "bio": "A seasoned Product Strategy VP with over 11 years in Biotech & MedTech. Known for rigorous methodology."
+  },
+  {
+    "id": "EXP_006",
+    "name": "Sarah Liu",
+    "title": "Chief Technology Officer (CTO)",
+    "domain": "Fintech & Blockchain",
+    "years_experience": 18,
+    "expertise_tags": [
+      "Fintech",
+      "Risk Assessment"
+    ],
+    "evaluation_style": {
+      "bias": "Favors disruptive innovation",
+      "strictness": 4,
+      "focus_dimension": "economic_value"
+    },
+    "bio": "A seasoned Chief Technology Officer (CTO) with over 15 years in Fintech & Blockchain. Known for pragmatic analysis."
+  },
+  {
+    "id": "EXP_007",
+    "name": "Emily Tanaka",
+    "title": "Legal Counsel",
+    "domain": "Cybersecurity & Data Privacy",
+    "years_experience": 29,
+    "expertise_tags": [
+      "Cybersecurity",
+      "Market Analysis"
+    ],
+    "evaluation_style": {
+      "bias": "Data-driven & quantitative focus",
+      "strictness": 1,
+      "focus_dimension": "transformation_promotion"
+    },
+    "bio": "A seasoned Legal Counsel with over 18 years in Cybersecurity & Data Privacy. Known for visionary insights."
+  },
+  {
+    "id": "EXP_008",
+    "name": "James Garcia",
+    "title": "Senior Industry Analyst",
+    "domain": "Artificial Intelligence (LLM/CV)",
+    "years_experience": 17,
+    "expertise_tags": [
+      "Artificial",
+      "Financial Modeling"
+    ],
+    "evaluation_style": {
+      "bias": "Favors disruptive innovation",
+      "strictness": 3,
+      "focus_dimension": "economic_value"
+    },
+    "bio": "A seasoned Senior Industry Analyst with over 26 years in Artificial Intelligence (LLM/CV). Known for pragmatic analysis."
+  },
+  {
+    "id": "EXP_009",
+    "name": "Priya Wilson",
+    "title": "Academic Researcher",
+    "domain": "Consumer Electronics",
+    "years_experience": 25,
+    "expertise_tags": [
+      "Consumer",
+      "Tech Audit"
+    ],
+    "evaluation_style": {
+      "bias": "Skeptical of unproven tech",
+      "strictness": 10,
+      "focus_dimension": "transformation_promotion"
+    },
+    "bio": "A seasoned Academic Researcher with over 30 years in Consumer Electronics. Known for pragmatic analysis."
+  },
+  {
+    "id": "EXP_010",
+    "name": "Chen Patel",
+    "title": "Senior Industry Analyst",
+    "domain": "Consumer Electronics",
+    "years_experience": 16,
+    "expertise_tags": [
+      "Consumer",
+      "Market Analysis"
+    ],
+    "evaluation_style": {
+      "bias": "Focus on long-term scalability",
+      "strictness": 9,
+      "focus_dimension": "transformation_promotion"
+    },
+    "bio": "A seasoned Senior Industry Analyst with over 15 years in Consumer Electronics. Known for pragmatic analysis."
+  },
+  {
+    "id": "EXP_011",
+    "name": "Anna Patel",
+    "title": "Senior Industry Analyst",
+    "domain": "Cloud Infrastructure & SaaS",
+    "years_experience": 18,
+    "expertise_tags": [
+      "Cloud",
+      "Risk Assessment"
+    ],
+    "evaluation_style": {
+      "bias": "Skeptical of unproven tech",
+      "strictness": 1,
+      "focus_dimension": "transformation_promotion"
+    },
+    "bio": "A seasoned Senior Industry Analyst with over 20 years in Cloud Infrastructure & SaaS. Known for visionary insights."
+  },
+  {
+    "id": "EXP_012",
+    "name": "John Wilson",
+    "title": "Lead Actuary",
+    "domain": "Insurance Actuarial Science",
+    "years_experience": 32,
+    "expertise_tags": [
+      "Insurance",
+      "Tech Audit"
+    ],
+    "evaluation_style": {
+      "bias": "Strict adherence to compliance",
+      "strictness": 9,
+      "focus_dimension": "social_cultural_value"
+    },
+    "bio": "A seasoned Lead Actuary with over 13 years in Insurance Actuarial Science. Known for pragmatic analysis."
+  },
+  {
+    "id": "EXP_013",
+    "name": "Hiroshi Wang",
+    "title": "Legal Counsel",
+    "domain": "ESG & Sustainability",
+    "years_experience": 18,
+    "expertise_tags": [
+      "ESG",
+      "Market Analysis"
+    ],
+    "evaluation_style": {
+      "bias": "Favors disruptive innovation",
+      "strictness": 6,
+      "focus_dimension": "scientific_value"
+    },
+    "bio": "A seasoned Legal Counsel with over 13 years in ESG & Sustainability. Known for rigorous methodology."
+  },
+  {
+    "id": "EXP_014",
+    "name": "David Chen",
+    "title": "Chief Technology Officer (CTO)",
+    "domain": "ESG & Sustainability",
+    "years_experience": 34,
+    "expertise_tags": [
+      "ESG",
+      "Risk Assessment"
+    ],
+    "evaluation_style": {
+      "bias": "Strict adherence to compliance",
+      "strictness": 5,
+      "focus_dimension": "transformation_promotion"
+    },
+    "bio": "A seasoned Chief Technology Officer (CTO) with over 12 years in ESG & Sustainability. Known for visionary insights."
+  },
+  {
+    "id": "EXP_015",
+    "name": "Robert Zhang",
+    "title": "Product Strategy VP",
+    "domain": "Enterprise Software",
+    "years_experience": 11,
+    "expertise_tags": [
+      "Enterprise",
+      "Risk Assessment"
+    ],
+    "evaluation_style": {
+      "bias": "Conservative risk appetite",
+      "strictness": 8,
+      "focus_dimension": "technical_value"
+    },
+    "bio": "A seasoned Product Strategy VP with over 10 years in Enterprise Software. Known for pragmatic analysis."
+  },
+  {
+    "id": "EXP_016",
+    "name": "Wei Patel",
+    "title": "Senior Industry Analyst",
+    "domain": "Cloud Infrastructure & SaaS",
+    "years_experience": 29,
+    "expertise_tags": [
+      "Cloud",
+      "Tech Audit"
+    ],
+    "evaluation_style": {
+      "bias": "Data-driven & quantitative focus",
+      "strictness": 8,
+      "focus_dimension": "economic_value"
+    },
+    "bio": "A seasoned Senior Industry Analyst with over 27 years in Cloud Infrastructure & SaaS. Known for rigorous methodology."
+  },
+  {
+    "id": "EXP_017",
+    "name": "Sarah Wilson",
+    "title": "Lead Actuary",
+    "domain": "Insurance Actuarial Science",
+    "years_experience": 32,
+    "expertise_tags": [
+      "Insurance",
+      "Financial Modeling"
+    ],
+    "evaluation_style": {
+      "bias": "Strict adherence to compliance",
+      "strictness": 7,
+      "focus_dimension": "social_cultural_value"
+    },
+    "bio": "A seasoned Lead Actuary with over 14 years in Insurance Actuarial Science. Known for rigorous methodology."
+  },
+  {
+    "id": "EXP_018",
+    "name": "Sarah Rodriguez",
+    "title": "Legal Counsel",
+    "domain": "Corporate Law & Compliance",
+    "years_experience": 20,
+    "expertise_tags": [
+      "Corporate",
+      "Risk Assessment"
+    ],
+    "evaluation_style": {
+      "bias": "User-centric design focus",
+      "strictness": 9,
+      "focus_dimension": "transformation_promotion"
+    },
+    "bio": "A seasoned Legal Counsel with over 21 years in Corporate Law & Compliance. Known for visionary insights."
+  },
+  {
+    "id": "EXP_019",
+    "name": "Anna Wilson",
+    "title": "Product Strategy VP",
+    "domain": "Fintech & Blockchain",
+    "years_experience": 24,
+    "expertise_tags": [
+      "Fintech",
+      "Market Analysis"
+    ],
+    "evaluation_style": {
+      "bias": "Prioritizes social impact",
+      "strictness": 9,
+      "focus_dimension": "technical_value"
+    },
+    "bio": "A seasoned Product Strategy VP with over 15 years in Fintech & Blockchain. Known for rigorous methodology."
+  },
+  {
+    "id": "EXP_020",
+    "name": "Robert Wilson",
+    "title": "Senior Industry Analyst",
+    "domain": "Cloud Infrastructure & SaaS",
+    "years_experience": 17,
+    "expertise_tags": [
+      "Cloud",
+      "Risk Assessment"
+    ],
+    "evaluation_style": {
+      "bias": "Conservative risk appetite",
+      "strictness": 3,
+      "focus_dimension": "scientific_value"
+    },
+    "bio": "A seasoned Senior Industry Analyst with over 10 years in Cloud Infrastructure & SaaS. Known for visionary insights."
+  },
+  {
+    "id": "EXP_021",
+    "name": "Anna Rodriguez",
+    "title": "Academic Researcher",
+    "domain": "Biotech & MedTech",
+    "years_experience": 11,
+    "expertise_tags": [
+      "Biotech",
+      "Risk Assessment"
+    ],
+    "evaluation_style": {
+      "bias": "Data-driven & quantitative focus",
+      "strictness": 8,
+      "focus_dimension": "social_cultural_value"
+    },
+    "bio": "A seasoned Academic Researcher with over 16 years in Biotech & MedTech. Known for rigorous methodology."
+  },
+  {
+    "id": "EXP_022",
+    "name": "Emily Wang",
+    "title": "Product Strategy VP",
+    "domain": "Fintech & Blockchain",
+    "years_experience": 22,
+    "expertise_tags": [
+      "Fintech",
+      "Market Analysis"
+    ],
+    "evaluation_style": {
+      "bias": "User-centric design focus",
+      "strictness": 8,
+      "focus_dimension": "scientific_value"
+    },
+    "bio": "A seasoned Product Strategy VP with over 11 years in Fintech & Blockchain. Known for visionary insights."
+  },
+  {
+    "id": "EXP_023",
+    "name": "Emily Lee",
+    "title": "Chief Risk Officer (CRO)",
+    "domain": "Cloud Infrastructure & SaaS",
+    "years_experience": 26,
+    "expertise_tags": [
+      "Cloud",
+      "Tech Audit"
+    ],
+    "evaluation_style": {
+      "bias": "Focus on long-term scalability",
+      "strictness": 9,
+      "focus_dimension": "transformation_promotion"
+    },
+    "bio": "A seasoned Chief Risk Officer (CRO) with over 22 years in Cloud Infrastructure & SaaS. Known for pragmatic analysis."
+  },
+  {
+    "id": "EXP_024",
+    "name": "Fatima Rodriguez",
+    "title": "Senior Industry Analyst",
+    "domain": "Consumer Electronics",
+    "years_experience": 29,
+    "expertise_tags": [
+      "Consumer",
+      "Tech Audit"
+    ],
+    "evaluation_style": {
+      "bias": "Conservative risk appetite",
+      "strictness": 3,
+      "focus_dimension": "transformation_promotion"
+    },
+    "bio": "A seasoned Senior Industry Analyst with over 19 years in Consumer Electronics. Known for rigorous methodology."
+  },
+  {
+    "id": "EXP_025",
+    "name": "Priya Chen",
+    "title": "Chief Technology Officer (CTO)",
+    "domain": "Cybersecurity & Data Privacy",
+    "years_experience": 29,
+    "expertise_tags": [
+      "Cybersecurity",
+      "Risk Assessment"
+    ],
+    "evaluation_style": {
+      "bias": "Prioritizes social impact",
+      "strictness": 5,
+      "focus_dimension": "scientific_value"
+    },
+    "bio": "A seasoned Chief Technology Officer (CTO) with over 18 years in Cybersecurity & Data Privacy. Known for pragmatic analysis."
+  },
+  {
+    "id": "EXP_026",
+    "name": "Anna Rodriguez",
+    "title": "Legal Counsel",
+    "domain": "Corporate Law & Compliance",
+    "years_experience": 9,
+    "expertise_tags": [
+      "Corporate",
+      "Tech Audit"
+    ],
+    "evaluation_style": {
+      "bias": "Focus on long-term scalability",
+      "strictness": 5,
+      "focus_dimension": "technical_value"
+    },
+    "bio": "A seasoned Legal Counsel with over 20 years in Corporate Law & Compliance. Known for pragmatic analysis."
+  },
+  {
+    "id": "EXP_027",
+    "name": "Priya Brown",
+    "title": "Academic Researcher",
+    "domain": "Consumer Electronics",
+    "years_experience": 18,
+    "expertise_tags": [
+      "Consumer",
+      "Financial Modeling"
+    ],
+    "evaluation_style": {
+      "bias": "Prioritizes social impact",
+      "strictness": 2,
+      "focus_dimension": "scientific_value"
+    },
+    "bio": "A seasoned Academic Researcher with over 26 years in Consumer Electronics. Known for pragmatic analysis."
+  },
+  {
+    "id": "EXP_028",
+    "name": "Fatima Zhang",
+    "title": "Chief Risk Officer (CRO)",
+    "domain": "Artificial Intelligence (LLM/CV)",
+    "years_experience": 34,
+    "expertise_tags": [
+      "Artificial",
+      "Risk Assessment"
+    ],
+    "evaluation_style": {
+      "bias": "Conservative risk appetite",
+      "strictness": 2,
+      "focus_dimension": "transformation_promotion"
+    },
+    "bio": "A seasoned Chief Risk Officer (CRO) with over 27 years in Artificial Intelligence (LLM/CV). Known for rigorous methodology."
+  },
+  {
+    "id": "EXP_029",
+    "name": "Robert Rodriguez",
+    "title": "Legal Counsel",
+    "domain": "Consumer Electronics",
+    "years_experience": 16,
+    "expertise_tags": [
+      "Consumer",
+      "Financial Modeling"
+    ],
+    "evaluation_style": {
+      "bias": "Strict adherence to compliance",
+      "strictness": 8,
+      "focus_dimension": "technical_value"
+    },
+    "bio": "A seasoned Legal Counsel with over 26 years in Consumer Electronics. Known for rigorous methodology."
+  },
+  {
+    "id": "EXP_030",
+    "name": "Priya Liu",
+    "title": "Academic Researcher",
+    "domain": "Consumer Electronics",
+    "years_experience": 15,
+    "expertise_tags": [
+      "Consumer",
+      "Financial Modeling"
+    ],
+    "evaluation_style": {
+      "bias": "Conservative risk appetite",
+      "strictness": 10,
+      "focus_dimension": "technical_value"
+    },
+    "bio": "A seasoned Academic Researcher with over 15 years in Consumer Electronics. Known for pragmatic analysis."
+  },
+  {
+    "id": "EXP_031",
+    "name": "Sarah Rodriguez",
+    "title": "Product Strategy VP",
+    "domain": "Biotech & MedTech",
+    "years_experience": 24,
+    "expertise_tags": [
+      "Biotech",
+      "Tech Audit"
+    ],
+    "evaluation_style": {
+      "bias": "Data-driven & quantitative focus",
+      "strictness": 6,
+      "focus_dimension": "social_cultural_value"
+    },
+    "bio": "A seasoned Product Strategy VP with over 10 years in Biotech & MedTech. Known for visionary insights."
+  },
+  {
+    "id": "EXP_032",
+    "name": "Wei Chen",
+    "title": "Chief Technology Officer (CTO)",
+    "domain": "Biotech & MedTech",
+    "years_experience": 18,
+    "expertise_tags": [
+      "Biotech",
+      "Risk Assessment"
+    ],
+    "evaluation_style": {
+      "bias": "Skeptical of unproven tech",
+      "strictness": 8,
+      "focus_dimension": "social_cultural_value"
+    },
+    "bio": "A seasoned Chief Technology Officer (CTO) with over 20 years in Biotech & MedTech. Known for pragmatic analysis."
+  },
+  {
+    "id": "EXP_033",
+    "name": "John Liu",
+    "title": "Lead Actuary",
+    "domain": "Biotech & MedTech",
+    "years_experience": 24,
+    "expertise_tags": [
+      "Biotech",
+      "Risk Assessment"
+    ],
+    "evaluation_style": {
+      "bias": "User-centric design focus",
+      "strictness": 1,
+      "focus_dimension": "technical_value"
+    },
+    "bio": "A seasoned Lead Actuary with over 11 years in Biotech & MedTech. Known for visionary insights."
+  },
+  {
+    "id": "EXP_034",
+    "name": "Emma Patel",
+    "title": "Lead Actuary",
+    "domain": "Fintech & Blockchain",
+    "years_experience": 8,
+    "expertise_tags": [
+      "Fintech",
+      "Tech Audit"
+    ],
+    "evaluation_style": {
+      "bias": "User-centric design focus",
+      "strictness": 2,
+      "focus_dimension": "technical_value"
+    },
+    "bio": "A seasoned Lead Actuary with over 13 years in Fintech & Blockchain. Known for visionary insights."
+  },
+  {
+    "id": "EXP_035",
+    "name": "Anna Wilson",
+    "title": "Chief Technology Officer (CTO)",
+    "domain": "ESG & Sustainability",
+    "years_experience": 17,
+    "expertise_tags": [
+      "ESG",
+      "Tech Audit"
+    ],
+    "evaluation_style": {
+      "bias": "Strict adherence to compliance",
+      "strictness": 6,
+      "focus_dimension": "technical_value"
+    },
+    "bio": "A seasoned Chief Technology Officer (CTO) with over 13 years in ESG & Sustainability. Known for rigorous methodology."
+  },
+  {
+    "id": "EXP_036",
+    "name": "James Kim",
+    "title": "Lead Actuary",
+    "domain": "Biotech & MedTech",
+    "years_experience": 24,
+    "expertise_tags": [
+      "Biotech",
+      "Financial Modeling"
+    ],
+    "evaluation_style": {
+      "bias": "Focus on long-term scalability",
+      "strictness": 3,
+      "focus_dimension": "transformation_promotion"
+    },
+    "bio": "A seasoned Lead Actuary with over 12 years in Biotech & MedTech. Known for rigorous methodology."
+  },
+  {
+    "id": "EXP_037",
+    "name": "Michael Wang",
+    "title": "Senior Industry Analyst",
+    "domain": "Fintech & Blockchain",
+    "years_experience": 11,
+    "expertise_tags": [
+      "Fintech",
+      "Risk Assessment"
+    ],
+    "evaluation_style": {
+      "bias": "Conservative risk appetite",
+      "strictness": 4,
+      "focus_dimension": "transformation_promotion"
+    },
+    "bio": "A seasoned Senior Industry Analyst with over 20 years in Fintech & Blockchain. Known for visionary insights."
+  },
+  {
+    "id": "EXP_038",
+    "name": "John Wilson",
+    "title": "Chief Technology Officer (CTO)",
+    "domain": "Consumer Electronics",
+    "years_experience": 8,
+    "expertise_tags": [
+      "Consumer",
+      "Financial Modeling"
+    ],
+    "evaluation_style": {
+      "bias": "Prioritizes social impact",
+      "strictness": 8,
+      "focus_dimension": "scientific_value"
+    },
+    "bio": "A seasoned Chief Technology Officer (CTO) with over 22 years in Consumer Electronics. Known for rigorous methodology."
+  },
+  {
+    "id": "EXP_039",
+    "name": "Sarah Lee",
+    "title": "Lead Actuary",
+    "domain": "Insurance Actuarial Science",
+    "years_experience": 8,
+    "expertise_tags": [
+      "Insurance",
+      "Financial Modeling"
+    ],
+    "evaluation_style": {
+      "bias": "Strict adherence to compliance",
+      "strictness": 9,
+      "focus_dimension": "economic_value"
+    },
+    "bio": "A seasoned Lead Actuary with over 21 years in Insurance Actuarial Science. Known for visionary insights."
+  },
+  {
+    "id": "EXP_040",
+    "name": "Fatima Lee",
+    "title": "Senior Industry Analyst",
+    "domain": "Biotech & MedTech",
+    "years_experience": 9,
+    "expertise_tags": [
+      "Biotech",
+      "Financial Modeling"
+    ],
+    "evaluation_style": {
+      "bias": "Favors disruptive innovation",
+      "strictness": 8,
+      "focus_dimension": "transformation_promotion"
+    },
+    "bio": "A seasoned Senior Industry Analyst with over 15 years in Biotech & MedTech. Known for pragmatic analysis."
+  },
+  {
+    "id": "EXP_041",
+    "name": "Michael Taylor",
+    "title": "Legal Counsel",
+    "domain": "Biotech & MedTech",
+    "years_experience": 32,
+    "expertise_tags": [
+      "Biotech",
+      "Market Analysis"
+    ],
+    "evaluation_style": {
+      "bias": "Strict adherence to compliance",
+      "strictness": 3,
+      "focus_dimension": "transformation_promotion"
+    },
+    "bio": "A seasoned Legal Counsel with over 26 years in Biotech & MedTech. Known for visionary insights."
+  },
+  {
+    "id": "EXP_042",
+    "name": "Li Brown",
+    "title": "Academic Researcher",
+    "domain": "Consumer Electronics",
+    "years_experience": 16,
+    "expertise_tags": [
+      "Consumer",
+      "Tech Audit"
+    ],
+    "evaluation_style": {
+      "bias": "Skeptical of unproven tech",
+      "strictness": 10,
+      "focus_dimension": "economic_value"
+    },
+    "bio": "A seasoned Academic Researcher with over 29 years in Consumer Electronics. Known for visionary insights."
+  },
+  {
+    "id": "EXP_043",
+    "name": "Chen Johnson",
+    "title": "Legal Counsel",
+    "domain": "Corporate Law & Compliance",
+    "years_experience": 15,
+    "expertise_tags": [
+      "Corporate",
+      "Risk Assessment"
+    ],
+    "evaluation_style": {
+      "bias": "Prioritizes social impact",
+      "strictness": 7,
+      "focus_dimension": "scientific_value"
+    },
+    "bio": "A seasoned Legal Counsel with over 22 years in Corporate Law & Compliance. Known for pragmatic analysis."
+  },
+  {
+    "id": "EXP_044",
+    "name": "Sarah Johnson",
+    "title": "Legal Counsel",
+    "domain": "Cybersecurity & Data Privacy",
+    "years_experience": 23,
+    "expertise_tags": [
+      "Cybersecurity",
+      "Tech Audit"
+    ],
+    "evaluation_style": {
+      "bias": "Prioritizes social impact",
+      "strictness": 4,
+      "focus_dimension": "scientific_value"
+    },
+    "bio": "A seasoned Legal Counsel with over 20 years in Cybersecurity & Data Privacy. Known for pragmatic analysis."
+  },
+  {
+    "id": "EXP_045",
+    "name": "Michael Rodriguez",
+    "title": "Chief Technology Officer (CTO)",
+    "domain": "Artificial Intelligence (LLM/CV)",
+    "years_experience": 23,
+    "expertise_tags": [
+      "Artificial",
+      "Financial Modeling"
+    ],
+    "evaluation_style": {
+      "bias": "Favors disruptive innovation",
+      "strictness": 10,
+      "focus_dimension": "technical_value"
+    },
+    "bio": "A seasoned Chief Technology Officer (CTO) with over 20 years in Artificial Intelligence (LLM/CV). Known for visionary insights."
+  },
+  {
+    "id": "EXP_046",
+    "name": "David Zhang",
+    "title": "Product Strategy VP",
+    "domain": "Biotech & MedTech",
+    "years_experience": 15,
+    "expertise_tags": [
+      "Biotech",
+      "Financial Modeling"
+    ],
+    "evaluation_style": {
+      "bias": "Data-driven & quantitative focus",
+      "strictness": 10,
+      "focus_dimension": "social_cultural_value"
+    },
+    "bio": "A seasoned Product Strategy VP with over 27 years in Biotech & MedTech. Known for pragmatic analysis."
+  },
+  {
+    "id": "EXP_047",
+    "name": "John Rodriguez",
+    "title": "Product Strategy VP",
+    "domain": "Cloud Infrastructure & SaaS",
+    "years_experience": 21,
+    "expertise_tags": [
+      "Cloud",
+      "Risk Assessment"
+    ],
+    "evaluation_style": {
+      "bias": "Strict adherence to compliance",
+      "strictness": 10,
+      "focus_dimension": "technical_value"
+    },
+    "bio": "A seasoned Product Strategy VP with over 24 years in Cloud Infrastructure & SaaS. Known for rigorous methodology."
+  },
+  {
+    "id": "EXP_048",
+    "name": "Fatima Zhang",
+    "title": "Lead Actuary",
+    "domain": "Cloud Infrastructure & SaaS",
+    "years_experience": 22,
+    "expertise_tags": [
+      "Cloud",
+      "Financial Modeling"
+    ],
+    "evaluation_style": {
+      "bias": "Favors disruptive innovation",
+      "strictness": 6,
+      "focus_dimension": "technical_value"
+    },
+    "bio": "A seasoned Lead Actuary with over 10 years in Cloud Infrastructure & SaaS. Known for pragmatic analysis."
+  },
+  {
+    "id": "EXP_049",
+    "name": "Robert Patel",
+    "title": "Academic Researcher",
+    "domain": "Biotech & MedTech",
+    "years_experience": 17,
+    "expertise_tags": [
+      "Biotech",
+      "Market Analysis"
+    ],
+    "evaluation_style": {
+      "bias": "Prioritizes social impact",
+      "strictness": 9,
+      "focus_dimension": "economic_value"
+    },
+    "bio": "A seasoned Academic Researcher with over 29 years in Biotech & MedTech. Known for pragmatic analysis."
+  },
+  {
+    "id": "EXP_050",
+    "name": "Sarah Brown",
+    "title": "Chief Risk Officer (CRO)",
+    "domain": "Enterprise Software",
+    "years_experience": 30,
+    "expertise_tags": [
+      "Enterprise",
+      "Risk Assessment"
+    ],
+    "evaluation_style": {
+      "bias": "Conservative risk appetite",
+      "strictness": 6,
+      "focus_dimension": "scientific_value"
+    },
+    "bio": "A seasoned Chief Risk Officer (CRO) with over 17 years in Enterprise Software. Known for visionary insights."
+  },
+  {
+    "id": "EXP_051",
+    "name": "Sarah Müller",
+    "title": "Product Strategy VP",
+    "domain": "Consumer Electronics",
+    "years_experience": 27,
+    "expertise_tags": [
+      "Consumer",
+      "Risk Assessment"
+    ],
+    "evaluation_style": {
+      "bias": "User-centric design focus",
+      "strictness": 9,
+      "focus_dimension": "economic_value"
+    },
+    "bio": "A seasoned Product Strategy VP with over 20 years in Consumer Electronics. Known for pragmatic analysis."
+  },
+  {
+    "id": "EXP_052",
+    "name": "Li Zhang",
+    "title": "Legal Counsel",
+    "domain": "Corporate Law & Compliance",
+    "years_experience": 35,
+    "expertise_tags": [
+      "Corporate",
+      "Tech Audit"
+    ],
+    "evaluation_style": {
+      "bias": "Data-driven & quantitative focus",
+      "strictness": 4,
+      "focus_dimension": "economic_value"
+    },
+    "bio": "A seasoned Legal Counsel with over 30 years in Corporate Law & Compliance. Known for visionary insights."
+  },
+  {
+    "id": "EXP_053",
+    "name": "John Kim",
+    "title": "Chief Risk Officer (CRO)",
+    "domain": "Fintech & Blockchain",
+    "years_experience": 24,
+    "expertise_tags": [
+      "Fintech",
+      "Risk Assessment"
+    ],
+    "evaluation_style": {
+      "bias": "Favors disruptive innovation",
+      "strictness": 4,
+      "focus_dimension": "social_cultural_value"
+    },
+    "bio": "A seasoned Chief Risk Officer (CRO) with over 14 years in Fintech & Blockchain. Known for rigorous methodology."
+  },
+  {
+    "id": "EXP_054",
+    "name": "Robert Liu",
+    "title": "Chief Technology Officer (CTO)",
+    "domain": "Biotech & MedTech",
+    "years_experience": 21,
+    "expertise_tags": [
+      "Biotech",
+      "Market Analysis"
+    ],
+    "evaluation_style": {
+      "bias": "Data-driven & quantitative focus",
+      "strictness": 9,
+      "focus_dimension": "economic_value"
+    },
+    "bio": "A seasoned Chief Technology Officer (CTO) with over 19 years in Biotech & MedTech. Known for rigorous methodology."
+  },
+  {
+    "id": "EXP_055",
+    "name": "David Rodriguez",
+    "title": "Academic Researcher",
+    "domain": "Consumer Electronics",
+    "years_experience": 12,
+    "expertise_tags": [
+      "Consumer",
+      "Tech Audit"
+    ],
+    "evaluation_style": {
+      "bias": "Prioritizes social impact",
+      "strictness": 6,
+      "focus_dimension": "technical_value"
+    },
+    "bio": "A seasoned Academic Researcher with over 27 years in Consumer Electronics. Known for visionary insights."
+  },
+  {
+    "id": "EXP_056",
+    "name": "Anna Kim",
+    "title": "Chief Risk Officer (CRO)",
+    "domain": "Fintech & Blockchain",
+    "years_experience": 34,
+    "expertise_tags": [
+      "Fintech",
+      "Financial Modeling"
+    ],
+    "evaluation_style": {
+      "bias": "Strict adherence to compliance",
+      "strictness": 8,
+      "focus_dimension": "transformation_promotion"
+    },
+    "bio": "A seasoned Chief Risk Officer (CRO) with over 20 years in Fintech & Blockchain. Known for visionary insights."
+  },
+  {
+    "id": "EXP_057",
+    "name": "Sarah Tanaka",
+    "title": "Lead Actuary",
+    "domain": "Enterprise Software",
+    "years_experience": 32,
+    "expertise_tags": [
+      "Enterprise",
+      "Financial Modeling"
+    ],
+    "evaluation_style": {
+      "bias": "Conservative risk appetite",
+      "strictness": 3,
+      "focus_dimension": "social_cultural_value"
+    },
+    "bio": "A seasoned Lead Actuary with over 28 years in Enterprise Software. Known for rigorous methodology."
+  },
+  {
+    "id": "EXP_058",
+    "name": "Robert Kim",
+    "title": "Academic Researcher",
+    "domain": "Biotech & MedTech",
+    "years_experience": 17,
+    "expertise_tags": [
+      "Biotech",
+      "Financial Modeling"
+    ],
+    "evaluation_style": {
+      "bias": "Prioritizes social impact",
+      "strictness": 3,
+      "focus_dimension": "technical_value"
+    },
+    "bio": "A seasoned Academic Researcher with over 20 years in Biotech & MedTech. Known for visionary insights."
+  },
+  {
+    "id": "EXP_059",
+    "name": "Emma Müller",
+    "title": "Chief Risk Officer (CRO)",
+    "domain": "Artificial Intelligence (LLM/CV)",
+    "years_experience": 16,
+    "expertise_tags": [
+      "Artificial",
+      "Risk Assessment"
+    ],
+    "evaluation_style": {
+      "bias": "User-centric design focus",
+      "strictness": 1,
+      "focus_dimension": "social_cultural_value"
+    },
+    "bio": "A seasoned Chief Risk Officer (CRO) with over 30 years in Artificial Intelligence (LLM/CV). Known for visionary insights."
+  },
+  {
+    "id": "EXP_060",
+    "name": "Elena Tanaka",
+    "title": "Chief Risk Officer (CRO)",
+    "domain": "Fintech & Blockchain",
+    "years_experience": 14,
+    "expertise_tags": [
+      "Fintech",
+      "Financial Modeling"
+    ],
+    "evaluation_style": {
+      "bias": "Focus on long-term scalability",
+      "strictness": 8,
+      "focus_dimension": "technical_value"
+    },
+    "bio": "A seasoned Chief Risk Officer (CRO) with over 21 years in Fintech & Blockchain. Known for pragmatic analysis."
+  },
+  {
+    "id": "EXP_061",
+    "name": "Fatima Lee",
+    "title": "Legal Counsel",
+    "domain": "Corporate Law & Compliance",
+    "years_experience": 28,
+    "expertise_tags": [
+      "Corporate",
+      "Financial Modeling"
+    ],
+    "evaluation_style": {
+      "bias": "Prioritizes social impact",
+      "strictness": 4,
+      "focus_dimension": "scientific_value"
+    },
+    "bio": "A seasoned Legal Counsel with over 14 years in Corporate Law & Compliance. Known for rigorous methodology."
+  },
+  {
+    "id": "EXP_062",
+    "name": "Chen Lee",
+    "title": "Academic Researcher",
+    "domain": "Cloud Infrastructure & SaaS",
+    "years_experience": 15,
+    "expertise_tags": [
+      "Cloud",
+      "Financial Modeling"
+    ],
+    "evaluation_style": {
+      "bias": "Skeptical of unproven tech",
+      "strictness": 2,
+      "focus_dimension": "technical_value"
+    },
+    "bio": "A seasoned Academic Researcher with over 29 years in Cloud Infrastructure & SaaS. Known for pragmatic analysis."
+  },
+  {
+    "id": "EXP_063",
+    "name": "Hiroshi Müller",
+    "title": "Product Strategy VP",
+    "domain": "Fintech & Blockchain",
+    "years_experience": 31,
+    "expertise_tags": [
+      "Fintech",
+      "Tech Audit"
+    ],
+    "evaluation_style": {
+      "bias": "Strict adherence to compliance",
+      "strictness": 6,
+      "focus_dimension": "transformation_promotion"
+    },
+    "bio": "A seasoned Product Strategy VP with over 30 years in Fintech & Blockchain. Known for rigorous methodology."
+  },
+  {
+    "id": "EXP_064",
+    "name": "Chen Chen",
+    "title": "Lead Actuary",
+    "domain": "Cybersecurity & Data Privacy",
+    "years_experience": 11,
+    "expertise_tags": [
+      "Cybersecurity",
+      "Financial Modeling"
+    ],
+    "evaluation_style": {
+      "bias": "User-centric design focus",
+      "strictness": 9,
+      "focus_dimension": "social_cultural_value"
+    },
+    "bio": "A seasoned Lead Actuary with over 18 years in Cybersecurity & Data Privacy. Known for pragmatic analysis."
+  },
+  {
+    "id": "EXP_065",
+    "name": "Hiroshi Taylor",
+    "title": "Senior Industry Analyst",
+    "domain": "Cloud Infrastructure & SaaS",
+    "years_experience": 33,
+    "expertise_tags": [
+      "Cloud",
+      "Tech Audit"
+    ],
+    "evaluation_style": {
+      "bias": "Focus on long-term scalability",
+      "strictness": 5,
+      "focus_dimension": "technical_value"
+    },
+    "bio": "A seasoned Senior Industry Analyst with over 16 years in Cloud Infrastructure & SaaS. Known for pragmatic analysis."
+  },
+  {
+    "id": "EXP_066",
+    "name": "Chen Johnson",
+    "title": "Legal Counsel",
+    "domain": "Enterprise Software",
+    "years_experience": 20,
+    "expertise_tags": [
+      "Enterprise",
+      "Market Analysis"
+    ],
+    "evaluation_style": {
+      "bias": "Strict adherence to compliance",
+      "strictness": 6,
+      "focus_dimension": "social_cultural_value"
+    },
+    "bio": "A seasoned Legal Counsel with over 21 years in Enterprise Software. Known for pragmatic analysis."
+  },
+  {
+    "id": "EXP_067",
+    "name": "John Smith",
+    "title": "Lead Actuary",
+    "domain": "ESG & Sustainability",
+    "years_experience": 15,
+    "expertise_tags": [
+      "ESG",
+      "Tech Audit"
+    ],
+    "evaluation_style": {
+      "bias": "Strict adherence to compliance",
+      "strictness": 9,
+      "focus_dimension": "scientific_value"
+    },
+    "bio": "A seasoned Lead Actuary with over 27 years in ESG & Sustainability. Known for pragmatic analysis."
+  },
+  {
+    "id": "EXP_068",
+    "name": "Anna Taylor",
+    "title": "Chief Risk Officer (CRO)",
+    "domain": "Cloud Infrastructure & SaaS",
+    "years_experience": 34,
+    "expertise_tags": [
+      "Cloud",
+      "Tech Audit"
+    ],
+    "evaluation_style": {
+      "bias": "Focus on long-term scalability",
+      "strictness": 1,
+      "focus_dimension": "economic_value"
+    },
+    "bio": "A seasoned Chief Risk Officer (CRO) with over 16 years in Cloud Infrastructure & SaaS. Known for pragmatic analysis."
+  },
+  {
+    "id": "EXP_069",
+    "name": "Anna Garcia",
+    "title": "Product Strategy VP",
+    "domain": "ESG & Sustainability",
+    "years_experience": 18,
+    "expertise_tags": [
+      "ESG",
+      "Risk Assessment"
+    ],
+    "evaluation_style": {
+      "bias": "Favors disruptive innovation",
+      "strictness": 6,
+      "focus_dimension": "technical_value"
+    },
+    "bio": "A seasoned Product Strategy VP with over 27 years in ESG & Sustainability. Known for pragmatic analysis."
+  },
+  {
+    "id": "EXP_070",
+    "name": "Chen Zhang",
+    "title": "Lead Actuary",
+    "domain": "Insurance Actuarial Science",
+    "years_experience": 35,
+    "expertise_tags": [
+      "Insurance",
+      "Tech Audit"
+    ],
+    "evaluation_style": {
+      "bias": "Conservative risk appetite",
+      "strictness": 10,
+      "focus_dimension": "economic_value"
+    },
+    "bio": "A seasoned Lead Actuary with over 21 years in Insurance Actuarial Science. Known for rigorous methodology."
+  },
+  {
+    "id": "EXP_071",
+    "name": "Priya Smith",
+    "title": "Lead Actuary",
+    "domain": "Insurance Actuarial Science",
+    "years_experience": 20,
+    "expertise_tags": [
+      "Insurance",
+      "Market Analysis"
+    ],
+    "evaluation_style": {
+      "bias": "Favors disruptive innovation",
+      "strictness": 3,
+      "focus_dimension": "transformation_promotion"
+    },
+    "bio": "A seasoned Lead Actuary with over 18 years in Insurance Actuarial Science. Known for rigorous methodology."
+  },
+  {
+    "id": "EXP_072",
+    "name": "Michael Patel",
+    "title": "Chief Risk Officer (CRO)",
+    "domain": "ESG & Sustainability",
+    "years_experience": 34,
+    "expertise_tags": [
+      "ESG",
+      "Market Analysis"
+    ],
+    "evaluation_style": {
+      "bias": "Data-driven & quantitative focus",
+      "strictness": 3,
+      "focus_dimension": "scientific_value"
+    },
+    "bio": "A seasoned Chief Risk Officer (CRO) with over 19 years in ESG & Sustainability. Known for pragmatic analysis."
+  },
+  {
+    "id": "EXP_073",
+    "name": "David Smith",
+    "title": "Legal Counsel",
+    "domain": "Fintech & Blockchain",
+    "years_experience": 18,
+    "expertise_tags": [
+      "Fintech",
+      "Market Analysis"
+    ],
+    "evaluation_style": {
+      "bias": "Skeptical of unproven tech",
+      "strictness": 1,
+      "focus_dimension": "transformation_promotion"
+    },
+    "bio": "A seasoned Legal Counsel with over 11 years in Fintech & Blockchain. Known for visionary insights."
+  },
+  {
+    "id": "EXP_074",
+    "name": "James Taylor",
+    "title": "Senior Industry Analyst",
+    "domain": "Consumer Electronics",
+    "years_experience": 8,
+    "expertise_tags": [
+      "Consumer",
+      "Market Analysis"
+    ],
+    "evaluation_style": {
+      "bias": "Prioritizes social impact",
+      "strictness": 10,
+      "focus_dimension": "scientific_value"
+    },
+    "bio": "A seasoned Senior Industry Analyst with over 19 years in Consumer Electronics. Known for visionary insights."
+  },
+  {
+    "id": "EXP_075",
+    "name": "Robert Müller",
+    "title": "Senior Industry Analyst",
+    "domain": "Biotech & MedTech",
+    "years_experience": 30,
+    "expertise_tags": [
+      "Biotech",
+      "Market Analysis"
+    ],
+    "evaluation_style": {
+      "bias": "Skeptical of unproven tech",
+      "strictness": 5,
+      "focus_dimension": "technical_value"
+    },
+    "bio": "A seasoned Senior Industry Analyst with over 23 years in Biotech & MedTech. Known for pragmatic analysis."
+  },
+  {
+    "id": "EXP_076",
+    "name": "James Wang",
+    "title": "Chief Risk Officer (CRO)",
+    "domain": "ESG & Sustainability",
+    "years_experience": 16,
+    "expertise_tags": [
+      "ESG",
+      "Risk Assessment"
+    ],
+    "evaluation_style": {
+      "bias": "Favors disruptive innovation",
+      "strictness": 3,
+      "focus_dimension": "scientific_value"
+    },
+    "bio": "A seasoned Chief Risk Officer (CRO) with over 13 years in ESG & Sustainability. Known for rigorous methodology."
+  },
+  {
+    "id": "EXP_077",
+    "name": "Chen Liu",
+    "title": "Legal Counsel",
+    "domain": "Biotech & MedTech",
+    "years_experience": 31,
+    "expertise_tags": [
+      "Biotech",
+      "Risk Assessment"
+    ],
+    "evaluation_style": {
+      "bias": "Focus on long-term scalability",
+      "strictness": 7,
+      "focus_dimension": "economic_value"
+    },
+    "bio": "A seasoned Legal Counsel with over 16 years in Biotech & MedTech. Known for rigorous methodology."
+  },
+  {
+    "id": "EXP_078",
+    "name": "David Johnson",
+    "title": "Chief Risk Officer (CRO)",
+    "domain": "Enterprise Software",
+    "years_experience": 32,
+    "expertise_tags": [
+      "Enterprise",
+      "Risk Assessment"
+    ],
+    "evaluation_style": {
+      "bias": "Prioritizes social impact",
+      "strictness": 8,
+      "focus_dimension": "economic_value"
+    },
+    "bio": "A seasoned Chief Risk Officer (CRO) with over 22 years in Enterprise Software. Known for pragmatic analysis."
+  },
+  {
+    "id": "EXP_079",
+    "name": "Wei Johnson",
+    "title": "Legal Counsel",
+    "domain": "Corporate Law & Compliance",
+    "years_experience": 21,
+    "expertise_tags": [
+      "Corporate",
+      "Market Analysis"
+    ],
+    "evaluation_style": {
+      "bias": "Strict adherence to compliance",
+      "strictness": 3,
+      "focus_dimension": "transformation_promotion"
+    },
+    "bio": "A seasoned Legal Counsel with over 15 years in Corporate Law & Compliance. Known for rigorous methodology."
+  },
+  {
+    "id": "EXP_080",
+    "name": "James Liu",
+    "title": "Lead Actuary",
+    "domain": "Biotech & MedTech",
+    "years_experience": 27,
+    "expertise_tags": [
+      "Biotech",
+      "Financial Modeling"
+    ],
+    "evaluation_style": {
+      "bias": "Favors disruptive innovation",
+      "strictness": 3,
+      "focus_dimension": "scientific_value"
+    },
+    "bio": "A seasoned Lead Actuary with over 11 years in Biotech & MedTech. Known for pragmatic analysis."
+  },
+  {
+    "id": "EXP_081",
+    "name": "Elena Chen",
+    "title": "Chief Risk Officer (CRO)",
+    "domain": "Artificial Intelligence (LLM/CV)",
+    "years_experience": 32,
+    "expertise_tags": [
+      "Artificial",
+      "Market Analysis"
+    ],
+    "evaluation_style": {
+      "bias": "Prioritizes social impact",
+      "strictness": 5,
+      "focus_dimension": "social_cultural_value"
+    },
+    "bio": "A seasoned Chief Risk Officer (CRO) with over 28 years in Artificial Intelligence (LLM/CV). Known for visionary insights."
+  },
+  {
+    "id": "EXP_082",
+    "name": "David Liu",
+    "title": "Lead Actuary",
+    "domain": "ESG & Sustainability",
+    "years_experience": 25,
+    "expertise_tags": [
+      "ESG",
+      "Tech Audit"
+    ],
+    "evaluation_style": {
+      "bias": "Skeptical of unproven tech",
+      "strictness": 7,
+      "focus_dimension": "economic_value"
+    },
+    "bio": "A seasoned Lead Actuary with over 29 years in ESG & Sustainability. Known for pragmatic analysis."
+  },
+  {
+    "id": "EXP_083",
+    "name": "Wei Lee",
+    "title": "Legal Counsel",
+    "domain": "Fintech & Blockchain",
+    "years_experience": 29,
+    "expertise_tags": [
+      "Fintech",
+      "Risk Assessment"
+    ],
+    "evaluation_style": {
+      "bias": "Strict adherence to compliance",
+      "strictness": 10,
+      "focus_dimension": "transformation_promotion"
+    },
+    "bio": "A seasoned Legal Counsel with over 29 years in Fintech & Blockchain. Known for visionary insights."
+  },
+  {
+    "id": "EXP_084",
+    "name": "John Smith",
+    "title": "Academic Researcher",
+    "domain": "Cybersecurity & Data Privacy",
+    "years_experience": 31,
+    "expertise_tags": [
+      "Cybersecurity",
+      "Tech Audit"
+    ],
+    "evaluation_style": {
+      "bias": "Skeptical of unproven tech",
+      "strictness": 6,
+      "focus_dimension": "scientific_value"
+    },
+    "bio": "A seasoned Academic Researcher with over 10 years in Cybersecurity & Data Privacy. Known for pragmatic analysis."
+  },
+  {
+    "id": "EXP_085",
+    "name": "Hiroshi Rodriguez",
+    "title": "Chief Technology Officer (CTO)",
+    "domain": "Enterprise Software",
+    "years_experience": 31,
+    "expertise_tags": [
+      "Enterprise",
+      "Tech Audit"
+    ],
+    "evaluation_style": {
+      "bias": "Focus on long-term scalability",
+      "strictness": 9,
+      "focus_dimension": "transformation_promotion"
+    },
+    "bio": "A seasoned Chief Technology Officer (CTO) with over 13 years in Enterprise Software. Known for visionary insights."
+  },
+  {
+    "id": "EXP_086",
+    "name": "Sarah Brown",
+    "title": "Lead Actuary",
+    "domain": "Insurance Actuarial Science",
+    "years_experience": 22,
+    "expertise_tags": [
+      "Insurance",
+      "Risk Assessment"
+    ],
+    "evaluation_style": {
+      "bias": "Conservative risk appetite",
+      "strictness": 1,
+      "focus_dimension": "economic_value"
+    },
+    "bio": "A seasoned Lead Actuary with over 16 years in Insurance Actuarial Science. Known for visionary insights."
+  },
+  {
+    "id": "EXP_087",
+    "name": "James Brown",
+    "title": "Academic Researcher",
+    "domain": "Consumer Electronics",
+    "years_experience": 21,
+    "expertise_tags": [
+      "Consumer",
+      "Tech Audit"
+    ],
+    "evaluation_style": {
+      "bias": "Strict adherence to compliance",
+      "strictness": 10,
+      "focus_dimension": "transformation_promotion"
+    },
+    "bio": "A seasoned Academic Researcher with over 26 years in Consumer Electronics. Known for visionary insights."
+  },
+  {
+    "id": "EXP_088",
+    "name": "Priya Brown",
+    "title": "Senior Industry Analyst",
+    "domain": "Cloud Infrastructure & SaaS",
+    "years_experience": 24,
+    "expertise_tags": [
+      "Cloud",
+      "Tech Audit"
+    ],
+    "evaluation_style": {
+      "bias": "Skeptical of unproven tech",
+      "strictness": 8,
+      "focus_dimension": "technical_value"
+    },
+    "bio": "A seasoned Senior Industry Analyst with over 29 years in Cloud Infrastructure & SaaS. Known for pragmatic analysis."
+  },
+  {
+    "id": "EXP_089",
+    "name": "David Müller",
+    "title": "Product Strategy VP",
+    "domain": "ESG & Sustainability",
+    "years_experience": 32,
+    "expertise_tags": [
+      "ESG",
+      "Market Analysis"
+    ],
+    "evaluation_style": {
+      "bias": "Focus on long-term scalability",
+      "strictness": 9,
+      "focus_dimension": "technical_value"
+    },
+    "bio": "A seasoned Product Strategy VP with over 18 years in ESG & Sustainability. Known for rigorous methodology."
+  },
+  {
+    "id": "EXP_090",
+    "name": "John Liu",
+    "title": "Legal Counsel",
+    "domain": "Corporate Law & Compliance",
+    "years_experience": 27,
+    "expertise_tags": [
+      "Corporate",
+      "Tech Audit"
+    ],
+    "evaluation_style": {
+      "bias": "Data-driven & quantitative focus",
+      "strictness": 10,
+      "focus_dimension": "scientific_value"
+    },
+    "bio": "A seasoned Legal Counsel with over 13 years in Corporate Law & Compliance. Known for rigorous methodology."
+  },
+  {
+    "id": "EXP_091",
+    "name": "Wei Zhang",
+    "title": "Legal Counsel",
+    "domain": "Corporate Law & Compliance",
+    "years_experience": 27,
+    "expertise_tags": [
+      "Corporate",
+      "Financial Modeling"
+    ],
+    "evaluation_style": {
+      "bias": "Strict adherence to compliance",
+      "strictness": 1,
+      "focus_dimension": "economic_value"
+    },
+    "bio": "A seasoned Legal Counsel with over 25 years in Corporate Law & Compliance. Known for rigorous methodology."
+  },
+  {
+    "id": "EXP_092",
+    "name": "Sarah Johnson",
+    "title": "Lead Actuary",
+    "domain": "Insurance Actuarial Science",
+    "years_experience": 27,
+    "expertise_tags": [
+      "Insurance",
+      "Financial Modeling"
+    ],
+    "evaluation_style": {
+      "bias": "Skeptical of unproven tech",
+      "strictness": 1,
+      "focus_dimension": "scientific_value"
+    },
+    "bio": "A seasoned Lead Actuary with over 28 years in Insurance Actuarial Science. Known for visionary insights."
+  },
+  {
+    "id": "EXP_093",
+    "name": "Chen Chen",
+    "title": "Product Strategy VP",
+    "domain": "Consumer Electronics",
+    "years_experience": 12,
+    "expertise_tags": [
+      "Consumer",
+      "Financial Modeling"
+    ],
+    "evaluation_style": {
+      "bias": "Strict adherence to compliance",
+      "strictness": 3,
+      "focus_dimension": "technical_value"
+    },
+    "bio": "A seasoned Product Strategy VP with over 10 years in Consumer Electronics. Known for pragmatic analysis."
+  },
+  {
+    "id": "EXP_094",
+    "name": "Li Johnson",
+    "title": "Lead Actuary",
+    "domain": "Biotech & MedTech",
+    "years_experience": 12,
+    "expertise_tags": [
+      "Biotech",
+      "Market Analysis"
+    ],
+    "evaluation_style": {
+      "bias": "Skeptical of unproven tech",
+      "strictness": 9,
+      "focus_dimension": "economic_value"
+    },
+    "bio": "A seasoned Lead Actuary with over 30 years in Biotech & MedTech. Known for pragmatic analysis."
+  },
+  {
+    "id": "EXP_095",
+    "name": "David Taylor",
+    "title": "Lead Actuary",
+    "domain": "Insurance Actuarial Science",
+    "years_experience": 11,
+    "expertise_tags": [
+      "Insurance",
+      "Financial Modeling"
+    ],
+    "evaluation_style": {
+      "bias": "Data-driven & quantitative focus",
+      "strictness": 4,
+      "focus_dimension": "scientific_value"
+    },
+    "bio": "A seasoned Lead Actuary with over 30 years in Insurance Actuarial Science. Known for rigorous methodology."
+  },
+  {
+    "id": "EXP_096",
+    "name": "Emma Chen",
+    "title": "Senior Industry Analyst",
+    "domain": "Biotech & MedTech",
+    "years_experience": 34,
+    "expertise_tags": [
+      "Biotech",
+      "Financial Modeling"
+    ],
+    "evaluation_style": {
+      "bias": "Conservative risk appetite",
+      "strictness": 8,
+      "focus_dimension": "scientific_value"
+    },
+    "bio": "A seasoned Senior Industry Analyst with over 27 years in Biotech & MedTech. Known for pragmatic analysis."
+  },
+  {
+    "id": "EXP_097",
+    "name": "Emily Lee",
+    "title": "Senior Industry Analyst",
+    "domain": "Artificial Intelligence (LLM/CV)",
+    "years_experience": 8,
+    "expertise_tags": [
+      "Artificial",
+      "Financial Modeling"
+    ],
+    "evaluation_style": {
+      "bias": "User-centric design focus",
+      "strictness": 8,
+      "focus_dimension": "social_cultural_value"
+    },
+    "bio": "A seasoned Senior Industry Analyst with over 18 years in Artificial Intelligence (LLM/CV). Known for visionary insights."
+  },
+  {
+    "id": "EXP_098",
+    "name": "Anna Lee",
+    "title": "Chief Technology Officer (CTO)",
+    "domain": "Enterprise Software",
+    "years_experience": 20,
+    "expertise_tags": [
+      "Enterprise",
+      "Market Analysis"
+    ],
+    "evaluation_style": {
+      "bias": "Conservative risk appetite",
+      "strictness": 9,
+      "focus_dimension": "social_cultural_value"
+    },
+    "bio": "A seasoned Chief Technology Officer (CTO) with over 28 years in Enterprise Software. Known for rigorous methodology."
+  },
+  {
+    "id": "EXP_099",
+    "name": "John Wilson",
+    "title": "Lead Actuary",
+    "domain": "Cloud Infrastructure & SaaS",
+    "years_experience": 28,
+    "expertise_tags": [
+      "Cloud",
+      "Market Analysis"
+    ],
+    "evaluation_style": {
+      "bias": "Skeptical of unproven tech",
+      "strictness": 10,
+      "focus_dimension": "social_cultural_value"
+    },
+    "bio": "A seasoned Lead Actuary with over 23 years in Cloud Infrastructure & SaaS. Known for visionary insights."
+  },
+  {
+    "id": "EXP_100",
+    "name": "Anna Johnson",
+    "title": "Chief Technology Officer (CTO)",
+    "domain": "Cybersecurity & Data Privacy",
+    "years_experience": 9,
+    "expertise_tags": [
+      "Cybersecurity",
+      "Financial Modeling"
+    ],
+    "evaluation_style": {
+      "bias": "Data-driven & quantitative focus",
+      "strictness": 8,
+      "focus_dimension": "transformation_promotion"
+    },
+    "bio": "A seasoned Chief Technology Officer (CTO) with over 12 years in Cybersecurity & Data Privacy. Known for visionary insights."
+  }
+]
